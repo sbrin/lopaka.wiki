@@ -1,5 +1,15 @@
+- Delete,
+  Backspace: remove selected layers
+
+- Arrow keys: Move objects 1px
+- Shift+Arrow: Move objects 10px
+
 - Ctrl+C: Copy the selected layer.
 - Ctrl+V: Paste a copied layer onto the canvas.
 - Shift+Click: Select multiple layers by holding Shift and clicking on the layers you wish to select.
 - Ctrl+A: Select all layers on the canvas.
 - Ctrl+S: Save your current project to local storage.
+
+Modifiers
+- Shift: draw square Frame or Box
+- Alt: alter Circle and Disk center position
