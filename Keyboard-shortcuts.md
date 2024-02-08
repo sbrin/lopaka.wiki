@@ -1,4 +1,4 @@
-Actions
+## Actions
 
 - Delete,
   Backspace: remove selected layers
@@ -12,7 +12,10 @@ Actions
 - Esc: reset selection
 - Ctrl+S: Save your current project to local storage
 
-Modifiers
+## Modifiers
 
+#### Rectangle
 - Shift: hold to draw square Frame or Box
-- Alt: hold to alter Circle and Disk center position
+
+#### Paint tool
+- Shift: hold to draw a line
