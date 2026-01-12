@@ -14,8 +14,14 @@
 
 ## Modifiers
 
-#### Rectangle
-- Shift: hold to draw a square
+#### Rectangle & Ellipse
+- Shift: Create perfect squares/circles (1:1 aspect ratio)
+- Alt: Create shapes from the center point outward
+- Shift + Alt: Create perfect squares/circles from the center
+
+#### Line
+- Shift: Constrain to straight lines (horizontal, vertical, or 45° diagonal)
 
 #### Paint tool
 - Shift: hold to draw a line
+
